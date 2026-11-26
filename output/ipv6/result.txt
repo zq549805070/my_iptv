@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-11-26 02:47:52,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
+2026-11-27 02:26:36,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
 
 📺央视频道,#genre#
 CCTV-1,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
@@ -230,6 +230,7 @@ CETV-4,https://migu.188766.xyz/?migutoken=d5d19d868e1df41e984866fc7ca15071&id=CE
 四川卫视4K,https://t.freetv.fun/live/si-chuan-wei-shi-5.m3u8
 四川卫视4K,https://zby.130519.xyz/PLTV/11/224/3221226152/index.m3u8
 四川卫视4K,https://t.freetv.fun/live/si-chuan-wei-shi-11.php
+南国都市4K,https://cdn.qd.je/163189/ngds
 
 📡卫视频道,#genre#
 广东卫视,http://iptv.huuc.edu.cn/hls/gdhd.m3u8
