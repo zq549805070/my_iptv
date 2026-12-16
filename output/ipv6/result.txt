@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-15 12:55:44,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
+2026-12-16 11:50:40,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
 
 📺央视频道,#genre#
 CCTV-1,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
@@ -216,6 +216,8 @@ CETV-4,https://migu.188766.xyz/?migutoken=d5d19d868e1df41e984866fc7ca15071&id=CE
 江苏卫视4K,https://live.chinacert.cftest5.cn/zgst/live/jiangsu4k
 江苏卫视4K,http://ott.mobaibox.com/PLTV/4/224/3221228861/index.m3u8
 江苏卫视4K,http://j.s.bkpcp.top/jj/jsws
+江苏卫视4K,http://go.kdsvip.top/ysp/jsws
+广东卫视4K,http://go.kdsvip.top/ysp/gdws
 深圳卫视4K,https://migu.188766.xyz/?migutoken=dccca2b55855417c1288ab0cd7de47d5&id=%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86&pp=1
 深圳卫视4K,https://migu.188766.xyz/?migutoken=f8ec50f2717c063b8f19040b94cb3d12&id=%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86&pp=1
 深圳卫视4K,https://migu.188766.xyz/?migutoken=765a998f1dafde90262c0ab58f1ce460&id=%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86&pp=1
