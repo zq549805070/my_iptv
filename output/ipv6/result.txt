@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-20 22:26:16,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
+2026-12-22 01:57:18,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
 
 📺央视频道,#genre#
 CCTV-1,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
@@ -506,6 +506,7 @@ Viutv,http://smt.1678520.xyz/smt3.2.3.php?id=viu1_twn
 三立新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
 三立新闻,https://tv.iill.top/4gtv/229
 东森综合,https://hls-gateway.vpstv.net/streams/476987.m3u8
+东森综合,http://ktpremium.world:2095/live/80996723/20332/1003297.ts
 东森超视,https://stream1.freetv.fun/dong-sen-chao-shi-4.m3u8
 东森超视,https://smart.pendy.dpdns.org/Smart.php?id=ettvsuper
 东森超视,https://stream1.freetv.fun/dong-sen-chao-shi-2.m3u8
